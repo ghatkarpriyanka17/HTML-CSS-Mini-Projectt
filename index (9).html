@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Live Markdown Previewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>Live Documentation Editor (Markdown Preview)</header>
+
+<div class="container">
+  <textarea id="markdown" placeholder="Write Markdown here...">
+# Hello World
+
+This is **live markdown previewer**
+
+- Type on left
+- See preview on right
+
+`inline code`
+  </textarea>
+
+  <div id="preview"></div>
+</div>
+
+<script>
+const markdownInput = document.getElementById("markdown");
+const preview = document.getElementById("preview");
+
+function renderMarkdown(text) {
+  let html = text;
+
+  html = html.replace(/^### (.*$)/gim, "<h3>$1</h3>");
+  html = html.replace(/^## (.*$)/gim, "<h2>$1</h2>");
+  html = html.replace(/^# (.*$)/gim, "<h1>$1</h1>");
+
+  html = html.replace(/\*\*(.*?)\*\*/gim, "<b>$1</b>");
+  html = html.replace(/\*(.*?)\*/gim, "<i>$1</i>");
+
+  html = html.replace(/```([\s\S]*?)```/gim, "<pre><code>$1</code></pre>");
+  html = html.replace(/`(.*?)`/gim, "<code>$1</code>");
+
+  html = html.replace(/^\- (.*$)/gim, "<li>$1</li>");
+  html = html.replace(/(<li>.*<\/li>)/gim, "<ul>$1</ul>");
+
+  html = html.replace(/\n/gim, "<br>");
+
+  return html;
+}
+
+function updatePreview() {
+  preview.innerHTML = renderMarkdown(markdownInput.value);
+}
+
+markdownInput.addEventListener("input", updatePreview);
+updatePreview();
+</script>
+
+</body>
+</html>

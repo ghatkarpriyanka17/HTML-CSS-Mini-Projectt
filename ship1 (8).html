@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OceanLink Logistics | Global Shipping Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+    <!-- Leaflet CSS for interactive map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">OL</div>
+                <div class="logo-text">Ocean<span>Link</span></div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#tracking">Track Shipment</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="login-btn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="track-btn">
+                    <i class="fas fa-truck"></i> Track Shipment
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Connecting Continents, Delivering Excellence</h1>
+            <p>OceanLink Logistics provides sustainable, reliable, and innovative shipping solutions across 150+ countries worldwide.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn">Our Services</a>
+                <a href="#tracking" class="btn btn-secondary">Track Shipment</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500K+</div>
+                    <div class="stat-label">Containers Shipped</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99.8%</div>
+                    <div class="stat-label">On-Time Delivery</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive logistics solutions tailored to your business needs, with a focus on sustainability and efficiency.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3>Ocean Freight</h3>
+                    <p>Full container load (FCL) and less than container load (LCL) services with global coverage and competitive transit times.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Air Freight</h3>
+                    <p>Express air cargo solutions for time-sensitive shipments with real-time tracking and customs clearance support.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Logistics & Warehousing</h3>
+                    <p>End-to-end supply chain management including warehousing, distribution, and inventory management solutions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Sustainable Shipping</h3>
+                    <p>Eco-friendly shipping options with carbon-neutral programs and fuel-efficient vessels to reduce environmental impact.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Journey Across The Oceans</h2>
+                    <p>Founded in 1998, OceanLink Logistics has grown from a regional shipping provider to a global leader in maritime transportation and logistics solutions.</p>
+                    <p>Our fleet of modern, eco-friendly vessels and our commitment to innovation have made us the preferred partner for businesses worldwide seeking reliable and sustainable shipping solutions.</p>
+                    <p>At OceanLink, we believe in building lasting relationships through transparency, reliability, and a deep understanding of our clients' supply chain needs.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="number">25+</div>
+                            <div class="label">Years Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="number">1,200+</div>
+                            <div class="label">Global Experts</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="number">450+</div>
+                            <div class="label">Modern Vessels</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="number">98%</div>
+                            <div class="label">Client Retention</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1566404709129-8d1f2d8a7d7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" alt="OceanLink Logistics vessel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Tracking Section -->
+    <section class="tracking" id="tracking">
+        <div class="container">
+            <div class="section-title">
+                <h2>Track Your Shipment</h2>
+                <p>Get real-time visibility of your container's location, status, and estimated arrival time with our advanced tracking system</p>
+            </div>
+            
+            <div class="tracking-container">
+                <div class="tracking-form-section">
+                    <div class="tracking-options">
+                        <button class="option-btn active" data-type="container">Container Number</button>
+                        <button class="option-btn" data-type="booking">Booking Reference</button>
+                        <button class="option-btn" data-type="bol">Bill of Lading</button>
+                    </div>
+                    
+                    <form id="tracking-form" class="tracking-form">
+                        <div class="form-group">
+                            <input type="text" id="tracking-input" placeholder="Enter container number (e.g., OOLU1234567)" required>
+                            <div class="form-hints">
+                                <p><i class="fas fa-info-circle"></i> Valid format: 4 letters + 7 numbers (e.g., OOLU1234567)</p>
+                            </div>
+                        </div>
+                        <button type="submit" class="track-submit-btn">
+                            <i class="fas fa-search"></i> Track Shipment
+                        </button>
+                    </form>
+                    
+                    <div class="tracking-demo">
+                        <p>Try a demo tracking number: 
+                            <span class="demo-number" data-type="container" data-value="OOLU9876543">OOLU9876543</span> | 
+                            <span class="demo-number" data-type="booking" data-value="OOLBKG7654321">OOLBKG7654321</span> | 
+                            <span class="demo-number" data-type="bol" data-value="OOLBOL87654321">OOLBOL87654321</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="tracking-results" id="tracking-results">
+                    <div class="result-header">
+                        <div class="shipment-id">
+                            <h3>Container: <span class="container-number">OOLU9876543</span></h3>
+                            <div class="status-badge status-in-transit">In Transit</div>
+                        </div>
+                        <div class="shipment-meta">
+                            <p><i class="fas fa-ship"></i> Vessel: <strong>MSC GÜLSÜN</strong> | Voyage: <strong>265E</strong></p>
+                            <p><i class="fas fa-route"></i> Route: Shanghai → Singapore → Suez Canal → Rotterdam</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tracking-content">
+                        <div class="timeline-section">
+                            <h4>Shipment Timeline</h4>
+                            <div class="timeline" id="shipment-timeline">
+                                <!-- Timeline items will be dynamically inserted here -->
+                            </div>
+                        </div>
+                        
+                        <div class="map-section">
+                            <h4>Current Position & Route</h4>
+                            <div id="shipment-map"></div>
+                            <div class="map-legend">
+                                <div class="legend-item"><span class="legend-color origin"></span> Origin Port</div>
+                                <div class="legend-item"><span class="legend-color transit"></span> Transit Port</div>
+                                <div class="legend-item"><span class="legend-color current"></span> Current Position</div>
+                                <div class="legend-item"><span class="legend-color destination"></span> Destination Port</div>
+                            </div>
+                        </div>
+                        
+                        <div class="details-section">
+                            <h4>Shipment Details</h4>
+                            <div class="details-tabs">
+                                <button class="tab-btn active" data-tab="container">Container Details</button>
+                                <button class="tab-btn" data-tab="shipment">Shipment Information</button>
+                                <button class="tab-btn" data-tab="environmental">Environmental Impact</button>
+                                <button class="tab-btn" data-tab="documents">Documentation</button>
+                            </div>
+                            
+                            <div class="tab-content active" id="container-tab">
+                                <div class="details-grid">
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-cube"></i> Container Specifications</h5>
+                                        <ul>
+                                            <li><span>Type:</span> 40ft High Cube Dry Container</li>
+                                            <li><span>Weight Capacity:</span> 30,480 kg</li>
+                                            <li><span>Tare Weight:</span> 3,850 kg</li>
+                                            <li><span>Max Gross Weight:</span> 34,330 kg</li>
+                                            <li><span>Internal Dimensions:</span> 12.032m × 2.352m × 2.698m</li>
+                                            <li><span>Cubic Capacity:</span> 76.4 m³</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-shield-alt"></i> Security & Compliance</h5>
+                                        <ul>
+                                            <li><span>Seal Number:</span> SL987654321</span></li>
+                                            <li><span>Security Level:</span> High (ISO/PAS 17712)</li>
+                                            <li><span>CSC Plate:</span> Valid until Dec 2027</li>
+                                            <li><span>Last Inspection:</span> Jan 5, 2026</li>
+                                            <li><span>Condition:</span> Excellent (No damages reported)</li>
+                                            <li><span>Customs Status:</span> Cleared at origin port</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-thermometer-half"></i> Environmental Conditions</h5>
+                                        <ul>
+                                            <li><span>Current Temperature:</span> 22°C</li>
+                                            <li><span>Humidity Level:</span> 45%</li>
+                                            <li><span>Pressure:</span> 1013 hPa</li>
+                                            <li><span>Vibration Level:</span> Low (0.2g)</li>
+                                            <li><span>Last Reading:</span> Jan 28, 2026 at 14:25 UTC</li>
+                                            <li><span>Alerts:</span> None</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-history"></i> Container History</h5>
+                                        <ul>
+                                            <li><span>Manufactured:</span> Oct 2020 (CIMC, China)</li>
+                                            <li><span>Previous Voyages:</span> 18</li>
+                                            <li><span>Last Maintenance:</span> Dec 15, 2025</li>
+                                            <li><span>Next Scheduled Service:</span> Jul 2026</li>
+                                            <li><span>Repair History:</span> Minor dent repaired (Mar 2024)</li>
+                                            <li><span>Current Assignment:</span> Asia-Europe Trade Lane</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-content" id="shipment-tab">
+                                <div class="details-grid">
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-boxes"></i> Cargo Information</h5>
+                                        <ul>
+                                            <li><span>Cargo Type:</span> Electronics & Consumer Goods</li>
+                                            <li><span>Commodity Code:</span> 8517.62.00</li>
+                                            <li><span>Total Packages:</span> 420 cartons</li>
+                                            <li><span>Gross Weight:</span> 18,500 kg</li>
+                                            <li><span>Net Weight:</span> 16,850 kg</li>
+                                            <li><span>Dimensions:</span> 41.5 CBM</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-user-tie"></i> Parties Involved</h5>
+                                        <ul>
+                                            <li><span>Shipper:</span> Shanghai Tech Manufacturing Ltd.</li>
+                                            <li><span>Consignee:</span> European Distribution GmbH</li>
+                                            <li><span>Notify Party:</span> Amsterdam Logistics Center</li>
+                                            <li><span>Freight Forwarder:</span> Global Trade Solutions</li>
+                                            <li><span>Customs Broker:</span> EuroCustoms Partners</li>
+                                            <li><span>Insurance Provider:</span> Maritime Insure Ltd.</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-file-contract"></i> Commercial Details</h5>
+                                        <ul>
+                                            <li><span>Incoterms:</span> FOB Shanghai</li>
+                                            <li><span>Contract Number:</span> CT-2026-AS-78945</li>
+                                            <li><span>Invoice Value:</span> $245,000 USD</li>
+                                            <li><span>Insurance Coverage:</span> All Risks (110% of CIF value)</li>
+                                            <li><span>Payment Terms:</span> Letter of Credit</li>
+                                            <li><span>Currency:</span> USD</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-clipboard-list"></i> Regulatory Compliance</h5>
+                                        <ul>
+                                            <li><span>Export License:</span> CN-EXP-2026-87654</li>
+                                            <li><span>Import License:</span> EU-IMP-2026-34521</li>
+                                            <li><span>Certificate of Origin:</span> China Council for Promotion of International Trade</li>
+                                            <li><span>Phytosanitary Certificate:</span> Not required</li>
+                                            <li><span>Dangerous Goods:</span> None declared</li>
+                                            <li><span>Sanctions Screening:</span> Cleared (Jan 10, 2026)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-content" id="environmental-tab">
+                                <div class="details-grid">
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-leaf"></i> Carbon Footprint</h5>
+                                        <ul>
+                                            <li><span>Total CO2 Emissions:</span> 8.2 tons</li>
+                                            <li><span>Emissions per Container:</span> 2.05 tons</li>
+                                            <li><span>Industry Average:</span> 3.8 tons (46% reduction)</li>
+                                            <li><span>Offset Program:</span> OceanLink Green Initiative</li>
+                                            <li><span>Carbon Credits Purchased:</span> 10.5 tons</li>
+                                            <li><span>Certification:</span> ISO 14064-1 Verified</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-tint"></i> Environmental Impact</h5>
+                                        <ul>
+                                            <li><span>Fuel Consumption:</span> 42.3 tons (vs 58.7 industry avg)</li>
+                                            <li><span>Fuel Saved:</span> 1,240 liters vs. standard route</li>
+                                            <li><span>Ballast Water Treatment:</span> EcoClean System installed</li>
+                                            <li><span>NOx Emissions:</span> 18.5 tons (Tier III compliant)</li>
+                                            <li><span>SOx Emissions:</span> 0.8 tons (0.1% sulfur fuel)</li>
+                                            <li><span>Waste Management:</span> 100% compliant with MARPOL</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-chart-line"></i> Sustainability Metrics</h5>
+                                        <ul>
+                                            <li><span>Eco Rating:</span> <span class="eco-rating">A+</span></li>
+                                            <li><span>Slow Steaming Applied:</span> Yes (18.5 knots)</li>
+                                            <li><span>Weather Routing:</span> Optimized for fuel efficiency</li>
+                                            <li><span>Hull Cleaning:</span> Jan 5, 2026 (reduced drag by 8%)</li>
+                                            <li><span>Propeller Polish:</span> Jan 5, 2026 (improved efficiency 3%)</li>
+                                            <li><span>Energy Efficiency Design Index:</span> 12.8 gCO2/t·nm</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="detail-card">
+                                        <h5><i class="fas fa-globe-americas"></i> Green Initiatives</h5>
+                                        <ul>
+                                            <li><span>Alternative Fuels:</span> 15% biofuel blend used</li>
+                                            <li><span>Waste Reduction:</span> 98% of waste recycled onboard</li>
+                                            <li><span>Port Operations:</span> Shore power used at Rotterdam</li>
+                                            <li><span>Wildlife Protection:</span> Speed restrictions in sensitive areas</li>
+                                            <li><span>Community Projects:</span> Mangrove restoration (Singapore)</li>
+                                            <li><span>Sustainability Report:</span> <a href="#">Download 2025 Report</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-content" id="documents-tab">
+                                <div class="documents-container">
+                                    <div class="document-category">
+                                        <h5><i class="fas fa-file-invoice"></i> Commercial Documents</h5>
+                                        <ul class="doc-list">
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Commercial Invoice #INV-78945</a> <span class="doc-meta">Issued: Jan 8, 2026 | 2.4 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Packing List #PL-78945</a> <span class="doc-meta">Issued: Jan 8, 2026 | 1.8 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Certificate of Origin</a> <span class="doc-meta">Issued: Jan 9, 2026 | 0.9 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Insurance Certificate</a> <span class="doc-meta">Issued: Jan 9, 2026 | 1.2 MB</span></li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="document-category">
+                                        <h5><i class="fas fa-ship"></i> Shipping Documents</h5>
+                                        <ul class="doc-list">
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Bill of Lading #OOLBOL87654321</a> <span class="doc-meta">Issued: Jan 10, 2026 | 3.1 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Shipping Order</a> <span class="doc-meta">Issued: Jan 7, 2026 | 0.7 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Mate's Receipt</a> <span class="doc-meta">Issued: Jan 15, 2026 | 1.1 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Container Load Plan</a> <span class="doc-meta">Issued: Jan 14, 2026 | 2.3 MB</span></li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="document-category">
+                                        <h5><i class="fas fa-gavel"></i> Customs & Regulatory</h5>
+                                        <ul class="doc-list">
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Export Declaration (China)</a> <span class="doc-meta">Filed: Jan 10, 2026 | 1.5 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Import Declaration (Netherlands)</a> <span class="doc-meta">Filed: Jan 27, 2026 | 1.9 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Customs Valuation Report</a> <span class="doc-meta">Issued: Jan 27, 2026 | 2.2 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Import License #EU-IMP-2026-34521</a> <span class="doc-meta">Issued: Jan 12, 2026 | 0.8 MB</span></li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="document-category">
+                                        <h5><i class="fas fa-file-medical"></i> Special Certifications</h5>
+                                        <ul class="doc-list">
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Fumigation Certificate</a> <span class="doc-meta">Issued: Jan 9, 2026 | 0.6 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Quality Inspection Report</a> <span class="doc-meta">Issued: Jan 8, 2026 | 4.2 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Safety Data Sheets (SDS)</a> <span class="doc-meta">Issued: Jan 7, 2026 | 8.7 MB</span></li>
+                                            <li><a href="#"><i class="fas fa-file-pdf"></i> Compliance Certificate (REACH)</a> <span class="doc-meta">Issued: Jan 10, 2026 | 1.3 MB</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tracking-actions">
+                        <button class="btn action-btn"><i class="fas fa-download"></i> Download Full Report (PDF)</button>
+                        <button class="btn action-btn"><i class="fas fa-envelope"></i> Email Updates</button>
+                        <button class="btn action-btn"><i class="fas fa-print"></i> Print Summary</button>
+                        <button class="btn btn-secondary action-btn" id="new-tracking"><i class="fas fa-plus"></i> Track Another Shipment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Client Testimonials</h2>
+                <p>Hear from businesses that have transformed their supply chain with OceanLink Logistics</p>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>OceanLink's sustainable shipping options have helped us reduce our carbon footprint by 30% while maintaining cost efficiency. Their digital tracking platform gives us complete visibility of our supply chain.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div class="author-info">
+                            <h4>Michael Johnson</h4>
+                            <p>COO, Global Retail Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>When our critical shipment was delayed due to port congestion, OceanLink's team worked around the clock to find alternative routes. Their proactive communication and problem-solving saved our product launch.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ST</div>
+                        <div class="author-info">
+                            <h4>Sarah Thompson</h4>
+                            <p>Supply Chain Director, Tech Innovations Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>The integration of OceanLink's API with our ERP system has streamlined our logistics operations. Their team provided exceptional support during implementation and continues to deliver reliable service.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RL</div>
+                        <div class="author-info">
+                            <h4>Robert Lee</h4>
+                            <p>VP of Operations, Manufacturing Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <div class="logo-icon">OL</div>
+                        <div class="logo-text">Ocean<span>Link</span></div>
+                    </div>
+                    <p style="margin-top: 20px;">Connecting businesses across oceans with sustainable, reliable, and innovative shipping solutions since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">News & Insights</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Ocean Freight</a></li>
+                        <li><a href="#">Air Freight</a></li>
+                        <li><a href="#">Logistics & Warehousing</a></li>
+                        <li><a href="#">Supply Chain Solutions</a></li>
+                        <li><a href="#">Customs Clearance</a></li>
+                        <li><a href="#">Project Cargo</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Maritime Avenue, Rotterdam, Netherlands 3011AB</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+31 10 123 4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@oceanlink-logistics.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Monday - Friday: 8:00 AM - 6:00 PM CET</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 OceanLink Logistics. All Rights Reserved. | Designed with ❤️ for Global Shipping Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS for interactive map -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <script>
+        // Sample shipment data for different tracking types
+        const shipmentDatabase = {
+            container: {
+                "OOLU9876543": {
+                    status: "in-transit",
+                    vessel: "MSC GÜLSÜN",
+                    voyage: "265E",
+                    route: {
+                        points: [
+                            [31.2304, 121.4737], // Shanghai
+                            [1.2902, 103.8519],  // Singapore
+                            [30.0000, 32.5000],  // Suez Canal
+                            [34.2, 18.7],        // Current position (Mediterranean)
+                            [51.9225, 4.4792]    // Rotterdam
+                        ],
+                        labels: {
+                            origin: "Shanghai, China",
+                            transit: "Singapore",
+                            current: "Mediterranean Sea",
+                            destination: "Rotterdam, Netherlands"
+                        }
+                    },
+                    timeline: [
+                        {
+                            status: "completed",
+                            icon: "warehouse",
+                            title: "Shipment Received",
+                            date: "Jan 10, 2026 at 09:15 UTC",
+                            location: "Shanghai Port Terminal, China",
+                            description: "Container loaded and sealed. Documentation processed. Customs clearance completed."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Origin Port",
+                            date: "Jan 15, 2026 at 08:30 UTC",
+                            location: "Port of Shanghai, China",
+                            description: "Vessel MSC GÜLSÜN departed on schedule. All documentation verified."
+                        },
+                        {
+                            status: "completed",
+                            icon: "anchor",
+                            title: "Transit Port Stop",
+                            date: "Jan 22, 2026 at 14:15 UTC",
+                            location: "Port of Singapore",
+                            description: "Vessel arrived for transshipment operations. Container remained onboard."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Transit Port",
+                            date: "Jan 24, 2026 at 10:45 UTC",
+                            location: "Port of Singapore",
+                            description: "Vessel departed after successful transshipment. Next destination: Suez Canal."
+                        },
+                        {
+                            status: "current",
+                            icon: "map-marker-alt pulsing",
+                            title: "Currently In Transit",
+                            date: "Current Position: Jan 28, 2026 at 14:30 UTC",
+                            location: "Mediterranean Sea (34.2°N, 18.7°E)",
+                            description: "En route to Port of Rotterdam. ETA: Feb 5, 2026 at 09:00 UTC. Weather conditions favorable.",
+                            progress: 78
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "anchor",
+                            title: "Arrival at Destination",
+                            date: "Feb 5, 2026 at 09:00 UTC (Estimated)",
+                            location: "Port of Rotterdam, Netherlands",
+                            description: "Final destination port. Customs clearance will begin upon arrival."
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "truck",
+                            title: "Delivery to Consignee",
+                            date: "Feb 8, 2026 (Estimated)",
+                            location: "Amsterdam Distribution Center, Netherlands",
+                            description: "Final delivery to destination warehouse. Customs formalities completed."
+                        }
+                    ],
+                    containerDetails: {
+                        type: "40ft High Cube Dry Container",
+                        weightCapacity: "30,480 kg",
+                        tareWeight: "3,850 kg",
+                        maxGrossWeight: "34,330 kg",
+                        internalDimensions: "12.032m × 2.352m × 2.698m",
+                        cubicCapacity: "76.4 m³",
+                        sealNumber: "SL987654321",
+                        securityLevel: "High (ISO/PAS 17712)",
+                        cscPlate: "Valid until Dec 2027",
+                        lastInspection: "Jan 5, 2026",
+                        condition: "Excellent (No damages reported)",
+                        customsStatus: "Cleared at origin port",
+                        temperature: "22°C",
+                        humidity: "45%",
+                        pressure: "1013 hPa",
+                        vibrationLevel: "Low (0.2g)",
+                        lastReading: "Jan 28, 2026 at 14:25 UTC",
+                        alerts: "None",
+                        manufactured: "Oct 2020 (CIMC, China)",
+                        previousVoyages: "18",
+                        lastMaintenance: "Dec 15, 2025",
+                        nextScheduledService: "Jul 2026",
+                        repairHistory: "Minor dent repaired (Mar 2024)",
+                        currentAssignment: "Asia-Europe Trade Lane"
+                    },
+                    shipmentDetails: {
+                        cargoType: "Electronics & Consumer Goods",
+                        commodityCode: "8517.62.00",
+                        totalPackages: "420 cartons",
+                        grossWeight: "18,500 kg",
+                        netWeight: "16,850 kg",
+                        dimensions: "41.5 CBM",
+                        shipper: "Shanghai Tech Manufacturing Ltd.",
+                        consignee: "European Distribution GmbH",
+                        notifyParty: "Amsterdam Logistics Center",
+                        freightForwarder: "Global Trade Solutions",
+                        customsBroker: "EuroCustoms Partners",
+                        insuranceProvider: "Maritime Insure Ltd.",
+                        incoterms: "FOB Shanghai",
+                        contractNumber: "CT-2026-AS-78945",
+                        invoiceValue: "$245,000 USD",
+                        insuranceCoverage: "All Risks (110% of CIF value)",
+                        paymentTerms: "Letter of Credit",
+                        currency: "USD",
+                        exportLicense: "CN-EXP-2026-87654",
+                        importLicense: "EU-IMP-2026-34521",
+                        certificateOfOrigin: "China Council for Promotion of International Trade",
+                        phytosanitaryCertificate: "Not required",
+                        dangerousGoods: "None declared",
+                        sanctionsScreening: "Cleared (Jan 10, 2026)"
+                    },
+                    environmentalData: {
+                        totalCO2Emissions: "8.2 tons",
+                        emissionsPerContainer: "2.05 tons",
+                        industryAverage: "3.8 tons (46% reduction)",
+                        offsetProgram: "OceanLink Green Initiative",
+                        carbonCreditsPurchased: "10.5 tons",
+                        certification: "ISO 14064-1 Verified",
+                        fuelConsumption: "42.3 tons (vs 58.7 industry avg)",
+                        fuelSaved: "1,240 liters vs. standard route",
+                        ballastWaterTreatment: "EcoClean System installed",
+                        noxEmissions: "18.5 tons (Tier III compliant)",
+                        soxEmissions: "0.8 tons (0.1% sulfur fuel)",
+                        wasteManagement: "100% compliant with MARPOL",
+                        ecoRating: "A+",
+                        slowSteamingApplied: "Yes (18.5 knots)",
+                        weatherRouting: "Optimized for fuel efficiency",
+                        hullCleaning: "Jan 5, 2026 (reduced drag by 8%)",
+                        propellerPolish: "Jan 5, 2026 (improved efficiency 3%)",
+                        eedi: "12.8 gCO2/t·nm",
+                        alternativeFuels: "15% biofuel blend used",
+                        wasteReduction: "98% of waste recycled onboard",
+                        portOperations: "Shore power used at Rotterdam",
+                        wildlifeProtection: "Speed restrictions in sensitive areas",
+                        communityProjects: "Mangrove restoration (Singapore)"
+                    },
+                    documents: {
+                        commercial: [
+                            {name: "Commercial Invoice #INV-78945", date: "Jan 8, 2026", size: "2.4 MB"},
+                            {name: "Packing List #PL-78945", date: "Jan 8, 2026", size: "1.8 MB"},
+                            {name: "Certificate of Origin", date: "Jan 9, 2026", size: "0.9 MB"},
+                            {name: "Insurance Certificate", date: "Jan 9, 2026", size: "1.2 MB"}
+                        ],
+                        shipping: [
+                            {name: "Bill of Lading #OOLBOL87654321", date: "Jan 10, 2026", size: "3.1 MB"},
+                            {name: "Shipping Order", date: "Jan 7, 2026", size: "0.7 MB"},
+                            {name: "Mate's Receipt", date: "Jan 15, 2026", size: "1.1 MB"},
+                            {name: "Container Load Plan", date: "Jan 14, 2026", size: "2.3 MB"}
+                        ],
+                        customs: [
+                            {name: "Export Declaration (China)", date: "Jan 10, 2026", size: "1.5 MB"},
+                            {name: "Import Declaration (Netherlands)", date: "Jan 27, 2026", size: "1.9 MB"},
+                            {name: "Customs Valuation Report", date: "Jan 27, 2026", size: "2.2 MB"},
+                            {name: "Import License #EU-IMP-2026-34521", date: "Jan 12, 2026", size: "0.8 MB"}
+                        ],
+                        special: [
+                            {name: "Fumigation Certificate", date: "Jan 9, 2026", size: "0.6 MB"},
+                            {name: "Quality Inspection Report", date: "Jan 8, 2026", size: "4.2 MB"},
+                            {name: "Safety Data Sheets (SDS)", date: "Jan 7, 2026", size: "8.7 MB"},
+                            {name: "Compliance Certificate (REACH)", date: "Jan 10, 2026", size: "1.3 MB"}
+                        ]
+                    }
+                },
+                "OOLU7654321": {
+                    status: "delivered",
+                    vessel: "EVER SMART",
+                    voyage: "118W",
+                    route: {
+                        points: [
+                            [35.6762, 139.6503], // Tokyo
+                            [34.0522, -118.2437], // Los Angeles
+                            [40.7128, -74.0060]   // New York
+                        ],
+                        labels: {
+                            origin: "Tokyo, Japan",
+                            transit: "Los Angeles, USA",
+                            current: "New York, USA",
+                            destination: "New York, USA"
+                        }
+                    },
+                    timeline: [
+                        {
+                            status: "completed",
+                            icon: "warehouse",
+                            title: "Shipment Received",
+                            date: "Dec 15, 2025 at 11:20 UTC",
+                            location: "Tokyo International Port, Japan",
+                            description: "Container loaded and sealed. Documentation processed."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Origin Port",
+                            date: "Dec 18, 2025 at 07:45 UTC",
+                            location: "Port of Tokyo, Japan",
+                            description: "Vessel EVER SMART departed on schedule."
+                        },
+                        {
+                            status: "completed",
+                            icon: "anchor",
+                            title: "Arrived at Transit Port",
+                            date: "Jan 5, 2026 at 09:30 UTC",
+                            location: "Port of Los Angeles, USA",
+                            description: "Vessel arrived. Container offloaded for rail transport."
+                        },
+                        {
+                            status: "completed",
+                            icon: "train",
+                            title: "Rail Transport",
+                            date: "Jan 6, 2026 at 14:15 UTC",
+                            location: "Los Angeles to New York",
+                            description: "Container loaded on intermodal train for cross-country transport."
+                        },
+                        {
+                            status: "completed",
+                            icon: "truck",
+                            title: "Final Delivery",
+                            date: "Jan 12, 2026 at 10:20 UTC",
+                            location: "New York Distribution Center, USA",
+                            description: "Container delivered to consignee. All documentation completed.",
+                            progress: 100
+                        }
+                    ]
+                }
+            },
+            booking: {
+                "OOLBKG7654321": {
+                    status: "in-transit",
+                    vessel: "MAERSK HANGZHOU",
+                    voyage: "305E",
+                    route: {
+                        points: [
+                            [22.3193, 114.1694], // Hong Kong
+                            [6.1378, 1.2700],    // Lome, Togo
+                            [36.8219, 10.1658],  // Tunis, Tunisia
+                            [41.0082, 28.9784],  // Istanbul, Turkey
+                            [45.4642, 9.1900]    // Milan, Italy
+                        ],
+                        labels: {
+                            origin: "Hong Kong",
+                            transit: "Lome, Togo",
+                            current: "Istanbul, Turkey",
+                            destination: "Milan, Italy"
+                        }
+                    },
+                    timeline: [
+                        {
+                            status: "completed",
+                            icon: "warehouse",
+                            title: "Booking Confirmed",
+                            date: "Jan 5, 2026 at 14:30 UTC",
+                            location: "OceanLink Logistics Hong Kong Office",
+                            description: "Booking OOLBKG7654321 confirmed. Container allocation completed."
+                        },
+                        {
+                            status: "completed",
+                            icon: "truck",
+                            title: "Container Picked Up",
+                            date: "Jan 8, 2026 at 09:15 UTC",
+                            location: "Shenzhen Manufacturing Zone, China",
+                            description: "Empty container picked up and delivered to shipper facility."
+                        },
+                        {
+                            status: "completed",
+                            icon: "warehouse",
+                            title: "Container Loaded",
+                            date: "Jan 9, 2026 at 16:45 UTC",
+                            location: "Shenzhen Manufacturing Zone, China",
+                            description: "Cargo loaded and container sealed. Documentation processed."
+                        },
+                        {
+                            status: "completed",
+                            icon: "truck",
+                            title: "Delivered to Port",
+                            date: "Jan 11, 2026 at 11:20 UTC",
+                            location: "Port of Hong Kong",
+                            description: "Container delivered to terminal. Customs clearance initiated."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Origin Port",
+                            date: "Jan 14, 2026 at 08:00 UTC",
+                            location: "Port of Hong Kong",
+                            description: "Vessel MAERSK HANGZHOU departed on schedule."
+                        },
+                        {
+                            status: "completed",
+                            icon: "anchor",
+                            title: "Transit Port Stop",
+                            date: "Jan 25, 2026 at 13:40 UTC",
+                            location: "Port of Lome, Togo",
+                            description: "Vessel arrived for cargo operations. Container remained onboard."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Transit Port",
+                            date: "Jan 26, 2026 at 19:15 UTC",
+                            location: "Port of Lome, Togo",
+                            description: "Vessel departed after cargo operations completed."
+                        },
+                        {
+                            status: "current",
+                            icon: "map-marker-alt pulsing",
+                            title: "Currently In Transit",
+                            date: "Current Position: Jan 28, 2026 at 15:10 UTC",
+                            location: "Approaching Istanbul Strait (41.1°N, 28.7°E)",
+                            description: "En route to Port of Istanbul. ETA: Jan 29, 2026 at 07:00 UTC.",
+                            progress: 85
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "anchor",
+                            title: "Arrival at Port",
+                            date: "Jan 29, 2026 at 07:00 UTC (Estimated)",
+                            location: "Port of Istanbul, Turkey",
+                            description: "Vessel arrival for transshipment operations."
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "truck",
+                            title: "Final Leg to Destination",
+                            date: "Feb 2, 2026 (Estimated)",
+                            location: "Istanbul to Milan",
+                            description: "Container will be transported by rail to Milan."
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "warehouse",
+                            title: "Delivery to Consignee",
+                            date: "Feb 4, 2026 (Estimated)",
+                            location: "Milan Distribution Center, Italy",
+                            description: "Final delivery to destination warehouse."
+                        }
+                    ]
+                }
+            },
+            bol: {
+                "OOLBOL87654321": {
+                    status: "in-transit",
+                    vessel: "CMA CGM ANTOINE DE SAINT EXUPERY",
+                    voyage: "042E",
+                    route: {
+                        points: [
+                            [1.2902, 103.8519],  // Singapore
+                            [-33.9249, 18.4241], // Cape Town
+                            [-34.6037, -58.3816],// Buenos Aires
+                            [-22.9068, -43.1729] // Rio de Janeiro
+                        ],
+                        labels: {
+                            origin: "Singapore",
+                            transit: "Cape Town, South Africa",
+                            current: "Buenos Aires, Argentina",
+                            destination: "Rio de Janeiro, Brazil"
+                        }
+                    },
+                    timeline: [
+                        {
+                            status: "completed",
+                            icon: "file-contract",
+                            title: "Bill of Lading Issued",
+                            date: "Jan 12, 2026 at 10:30 UTC",
+                            location: "OceanLink Logistics Singapore Office",
+                            description: "Original Bill of Lading OOLBOL87654321 issued. Telex release authorized."
+                        },
+                        {
+                            status: "completed",
+                            icon: "warehouse",
+                            title: "Cargo Received",
+                            date: "Jan 13, 2026 at 14:15 UTC",
+                            location: "Singapore Port Terminal",
+                            description: "Cargo received and container loaded. Documentation verified."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Origin Port",
+                            date: "Jan 15, 2026 at 09:45 UTC",
+                            location: "Port of Singapore",
+                            description: "Vessel CMA CGM ANTOINE DE SAINT EXUPERY departed on schedule."
+                        },
+                        {
+                            status: "completed",
+                            icon: "anchor",
+                            title: "Transit Port Stop",
+                            date: "Jan 28, 2026 at 08:20 UTC",
+                            location: "Port of Cape Town, South Africa",
+                            description: "Vessel arrived for bunkering and crew change. Container remained onboard."
+                        },
+                        {
+                            status: "completed",
+                            icon: "ship",
+                            title: "Departed Transit Port",
+                            date: "Jan 28, 2026 at 14:30 UTC",
+                            location: "Port of Cape Town, South Africa",
+                            description: "Vessel departed after operations completed. Next destination: Buenos Aires."
+                        },
+                        {
+                            status: "current",
+                            icon: "map-marker-alt pulsing",
+                            title: "Currently In Transit",
+                            date: "Current Position: Jan 28, 2026 at 16:45 UTC",
+                            location: "South Atlantic Ocean (35.8°S, 15.2°W)",
+                            description: "En route to Port of Buenos Aires. ETA: Feb 3, 2026 at 11:00 UTC.",
+                            progress: 65
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "anchor",
+                            title: "Arrival at Port",
+                            date: "Feb 3, 2026 at 11:00 UTC (Estimated)",
+                            location: "Port of Buenos Aires, Argentina",
+                            description: "Vessel arrival for cargo operations."
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "ship",
+                            title: "Final Leg to Destination",
+                            date: "Feb 7, 2026 (Estimated)",
+                            location: "Buenos Aires to Rio de Janeiro",
+                            description: "Vessel will proceed to final destination port."
+                        },
+                        {
+                            status: "upcoming",
+                            icon: "warehouse",
+                            title: "Delivery to Consignee",
+                            date: "Feb 10, 2026 (Estimated)",
+                            location: "Rio de Janeiro Distribution Center, Brazil",
+                            description: "Container delivery and customs clearance completed."
+                        }
+                    ]
+                }
+            }
+        };
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('nav ul');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if(window.scrollY > 100) {
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.boxShadow = 'var(--shadow)';
+                header.style.background = 'var(--white)';
+            }
+        });
+        
+        // Tracking functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const trackingForm = document.getElementById('tracking-form');
+            const trackingInput = document.getElementById('tracking-input');
+            const trackingResults = document.getElementById('tracking-results');
+            const trackingContainer = document.querySelector('.tracking-container');
+            const newTrackingBtn = document.getElementById('new-tracking');
+            const demoNumbers = document.querySelectorAll('.demo-number');
+            const optionBtns = document.querySelectorAll('.option-btn');
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            let activeTrackingType = 'container';
+            let shipmentMap = null;
+            
+            // Set up option buttons
+            optionBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    optionBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    activeTrackingType = btn.dataset.type;
+                    
+                    // Update placeholder based on tracking type
+                    switch(activeTrackingType) {
+                        case 'container':
+                            trackingInput.placeholder = 'Enter container number (e.g., OOLU1234567)';
+                            document.querySelector('.form-hints p').innerHTML = '<i class="fas fa-info-circle"></i> Valid format: 4 letters + 7 numbers (e.g., OOLU1234567)';
+                            break;
+                        case 'booking':
+                            trackingInput.placeholder = 'Enter booking reference (e.g., OOLBKG7654321)';
+                            document.querySelector('.form-hints p').innerHTML = '<i class="fas fa-info-circle"></i> Valid format: OOLBKG + 7 numbers (e.g., OOLBKG7654321)';
+                            break;
+                        case 'bol':
+                            trackingInput.placeholder = 'Enter bill of lading number (e.g., OOLBOL87654321)';
+                            document.querySelector('.form-hints p').innerHTML = '<i class="fas fa-info-circle"></i> Valid format: OOLBOL + 8 numbers (e.g., OOLBOL87654321)';
+                            break;
+                    }
+                });
+            });
+            
+            // Set up demo numbers
+            demoNumbers.forEach(demo => {
+                demo.addEventListener('click', (e) => {
+                    const type = e.target.dataset.type;
+                    const value = e.target.dataset.value;
+                    
+                    // Set the active tracking type
+                    optionBtns.forEach(btn => {
+                        if(btn.dataset.type === type) {
+                            btn.click();
+                        }
+                    });
+                    
+                    trackingInput.value = value;
+                    trackingForm.requestSubmit();
+                });
+            });
+            
+            // Set up tab navigation
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active tab button
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    // Show active tab content
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    document.getElementById(`${btn.dataset.tab}-tab`).classList.add('active');
+                });
+            });
+            
+            // Form submission handler
+            trackingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const trackingNumber = trackingInput.value.trim().toUpperCase();
+                
+                // Validate based on tracking type
+                let isValid = false;
+                let validationMessage = '';
+                
+                switch(activeTrackingType) {
+                    case 'container':
+                        const containerRegex = /^[A-Z]{4}\d{7}$/;
+                        isValid = containerRegex.test(trackingNumber);
+                        validationMessage = 'Please enter a valid container number (4 letters followed by 7 numbers)';
+                        break;
+                    case 'booking':
+                        const bookingRegex = /^OOLBKG\d{7}$/;
+                        isValid = bookingRegex.test(trackingNumber);
+                        validationMessage = 'Please enter a valid booking reference (OOLBKG followed by 7 numbers)';
+                        break;
+                    case 'bol':
+                        const bolRegex = /^OOLBOL\d{8}$/;
+                        isValid = bolRegex.test(trackingNumber);
+                        validationMessage = 'Please enter a valid bill of lading number (OOLBOL followed by 8 numbers)';
+                        break;
+                }
+                
+                if (!isValid) {
+                    alert(validationMessage);
+                    return;
+                }
+                
+                // Find shipment in database
+                const shipmentData = shipmentDatabase[activeTrackingType][trackingNumber];
+                
+                if (!shipmentData) {
+                    alert(`No shipment found for ${activeTrackingType} number: ${trackingNumber}`);
+                    return;
+                }
+                
+                // Update UI with shipment data
+                updateTrackingResults(shipmentData, trackingNumber);
+                
+                // Show results section
+                trackingResults.style.display = 'block';
+                trackingContainer.scrollIntoView({behavior: 'smooth'});
+            });
+            
+            // New tracking button
+            newTrackingBtn.addEventListener('click', () => {
+                trackingResults.style.display = 'none';
+                trackingInput.value = '';
+                window.scrollTo({
+                    top: document.getElementById('tracking').offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Initialize with demo data hidden
+            trackingResults.style.display = 'none';
+            
+            // Initialize map with default view
+            initMap([
+                [31.2304, 121.4737], // Shanghai
+                [1.2902, 103.8519],  // Singapore
+                [30.0000, 32.5000],  // Suez Canal
+                [34.2, 18.7],        // Current position (Mediterranean)
+                [51.9225, 4.4792]    // Rotterdam
+            ], [34.2, 18.7], "Shanghai", "Singapore", "Rotterdam");
+            
+            // Function to update tracking results
+            function updateTrackingResults(data, trackingNumber) {
+                // Update header
+                document.querySelector('.container-number').textContent = trackingNumber;
+                document.querySelector('.status-badge').textContent = data.status.replace('-', ' ').replace(/\b\w/g, l => l.toUpperCase());
+                document.querySelector('.status-badge').className = `status-badge status-${data.status}`;
+                
+                // Update vessel and route info
+                if (data.vessel && data.voyage) {
+                    document.querySelector('.shipment-meta').innerHTML = `
+                        <p><i class="fas fa-ship"></i> Vessel: <strong>${data.vessel}</strong> | Voyage: <strong>${data.voyage}</strong></p>
+                        <p><i class="fas fa-route"></i> Route: ${data.route.labels.origin} → ${data.route.labels.transit} → ${data.route.labels.destination}</p>
+                    `;
+                }
+                
+                // Update timeline
+                updateTimeline(data.timeline);
+                
+                // Update map
+                initMap(
+                    data.route.points, 
+                    data.route.points[3] || data.route.points[Math.floor(data.route.points.length/2)], 
+                    data.route.labels.origin, 
+                    data.route.labels.transit, 
+                    data.route.labels.destination
+                );
+                
+                // Update container details tab if available
+                if (data.containerDetails) {
+                    // Container details are already in the HTML for the demo
+                    // In a real app, we would dynamically populate these
+                }
+            }
+            
+            // Function to update timeline
+            function updateTimeline(events) {
+                const timelineEl = document.getElementById('shipment-timeline');
+                timelineEl.innerHTML = '';
+                
+                events.forEach(event => {
+                    const timelineItem = document.createElement('div');
+                    timelineItem.className = `timeline-item ${event.status}`;
+                    
+                    let iconHtml = `<i class="fas fa-${event.icon}"></i>`;
+                    if (event.icon.includes('pulsing')) {
+                        iconHtml = `<i class="fas fa-${event.icon.replace(' pulsing', '')} pulsing"></i>`;
+                    }
+                    
+                    timelineItem.innerHTML = `
+                        <div class="timeline-icon">
+                            ${iconHtml}
+                        </div>
+                        <div class="timeline-content">
+                            <h5>${event.title}</h5>
+                            <p class="timeline-date">${event.date}</p>
+                            <p class="timeline-location">${event.location}</p>
+                            <p class="timeline-desc">${event.description}</p>
+                            ${event.progress !== undefined ? `
+                            <div class="progress-bar">
+                                <div class="progress" style="width: ${event.progress}%"></div>
+                            </div>
+                            <div class="progress-labels">
+                                <span>Origin</span>
+                                <span>${event.progress}% Complete</span>
+                                <span>Destination</span>
+                            </div>
+                            ` : ''}
+                        </div>
+                    `;
+                    
+                    timelineEl.appendChild(timelineItem);
+                });
+            }
+            
+            // Function to initialize map
+            function initMap(routePoints, currentPosition, originLabel, transitLabel, destinationLabel) {
+                // Clear existing map if it exists
+                if (shipmentMap) {
+                    shipmentMap.eachLayer(function(layer) {
+                        if (layer instanceof L.Polyline || layer instanceof L.Marker) {
+                            shipmentMap.removeLayer(layer);
+                        }
+                    });
+                } else {
+                    // Initialize map if not already done
+                    shipmentMap = L.map('shipment-map').setView([currentPosition[0], currentPosition[1]], 5);
+                    
+                    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                    }).addTo(shipmentMap);
+                }
+                
+                // Draw route line
+                L.polyline(routePoints, {
+                    color: '#ff6b6b',
+                    weight: 4,
+                    opacity: 0.8,
+                    dashArray: '5, 10'
+                }).addTo(shipmentMap);
+                
+                // Add markers
+                // Origin marker
+                L.marker(routePoints[0], {
+                    icon: L.divIcon({
+                        className: 'map-marker origin-marker',
+                        html: `<div class="marker-pin origin"><i class="fas fa-circle"></i></div><div class="marker-label">${originLabel}</div>`,
+                        iconSize: [100, 40],
+                        iconAnchor: [50, 40]
+                    })
+                }).addTo(shipmentMap);
+                
+                // Transit marker (second point)
+                if (routePoints.length > 2) {
+                    L.marker(routePoints[1], {
+                        icon: L.divIcon({
+                            className: 'map-marker transit-marker',
+                            html: `<div class="marker-pin transit"><i class="fas fa-circle"></i></div><div class="marker-label">${transitLabel}</div>`,
+                            iconSize: [100, 40],
+                            iconAnchor: [50, 40]
+                        })
+                    }).addTo(shipmentMap);
+                }
+                
+                // Current position marker
+                L.marker(currentPosition, {
+                    icon: L.divIcon({
+                        className: 'map-marker current-marker',
+                        html: `<div class="marker-pin current pulsing"><i class="fas fa-location-arrow"></i></div><div class="marker-label">Current Position</div>`,
+                        iconSize: [120, 40],
+                        iconAnchor: [60, 40]
+                    })
+                }).addTo(shipmentMap).openPopup();
+                
+                // Destination marker
+                L.marker(routePoints[routePoints.length-1], {
+                    icon: L.divIcon({
+                        className: 'map-marker destination-marker',
+                        html: `<div class="marker-pin destination"><i class="fas fa-flag-checkered"></i></div><div class="marker-label">${destinationLabel}</div>`,
+                        iconSize: [100, 40],
+                        iconAnchor: [50, 40]
+                    })
+                }).addTo(shipmentMap);
+                
+                // Fit bounds to show entire route
+                const bounds = L.latLngBounds(routePoints);
+                shipmentMap.fitBounds(bounds, {padding: [50, 50]});
+            }
+        });
+    </script>
+</body>
+</html>
